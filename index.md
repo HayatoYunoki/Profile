@@ -25,8 +25,8 @@ show_downloads: false
 1. <u>H. Yunoki</u> and Y. Hasegawa, [Quantum speed limit and quantum kinetic uncertainty relation under feedback control](https://journals.aps.org/pra/accepted/10.1103/js8q-jfmn), Physical Review A, in press, [arXiv:2502.09081](https://arxiv.org/abs/2502.09081) (2026)
 
 ### プレプリント
-1. <u>H. Yunoki</u> and Y. Hasegawa, [Heisenberg Scaling in Many-Body Kinetic Uncertainty Relation via Quantum Feedback](https://arxiv.org/abs/2607.12264), arXiv preprint arXiv:2607.12264 (2025)
-2. <u>H. Yunoki</u> and Y. Hasegawa, [Kinetic Uncertainty Relation in Collective Dissipative Quantum Many-Body Systems](https://arxiv.org/abs/2604.05747), arXiv preprint arXiv:2604.05747 (2025)
+1. <u>H. Yunoki</u> and Y. Hasegawa, [Heisenberg Scaling in Many-Body Kinetic Uncertainty Relation via Quantum Feedback](https://arxiv.org/abs/2607.12264), arXiv preprint arXiv:2607.12264 (2026)
+2. <u>H. Yunoki</u> and Y. Hasegawa, [Kinetic Uncertainty Relation in Collective Dissipative Quantum Many-Body Systems](https://arxiv.org/abs/2604.05747), arXiv preprint arXiv:2604.05747 (2026)
 
 ### 学会 (査読あり)
 1. (ポスター, 国際) Y. Teranishi, <u>H. Yunoki</u>, D. Chung, N. Wittemeier, T. Shibamiya, Chemically Accurate End-to-End Classical Simulation of Qubitization-Based Quantum Phase Estimation on 1,024 GPUs, USA, Nov 2026.
@@ -96,8 +96,8 @@ show_downloads: false
 1. <u>H. Yunoki</u> and Y. Hasegawa, [Quantum speed limit and quantum kinetic uncertainty relation under feedback control](https://journals.aps.org/pra/accepted/10.1103/js8q-jfmn), Physical Review A, in press, [arXiv:2502.09081](https://arxiv.org/abs/2502.09081) (2026)
 
 ### Preprint
-1. <u>H. Yunoki</u> and Y. Hasegawa, [Heisenberg Scaling in Many-Body Kinetic Uncertainty Relation via Quantum Feedback](https://arxiv.org/abs/2607.12264), arXiv preprint arXiv:2607.12264 (2025)
-2. <u>H. Yunoki</u> and Y. Hasegawa, [Kinetic Uncertainty Relation in Collective Dissipative Quantum Many-Body Systems](https://arxiv.org/abs/2604.05747), arXiv preprint arXiv:2604.05747 (2025)
+1. <u>H. Yunoki</u> and Y. Hasegawa, [Heisenberg Scaling in Many-Body Kinetic Uncertainty Relation via Quantum Feedback](https://arxiv.org/abs/2607.12264), arXiv preprint arXiv:2607.12264 (2026)
+2. <u>H. Yunoki</u> and Y. Hasegawa, [Kinetic Uncertainty Relation in Collective Dissipative Quantum Many-Body Systems](https://arxiv.org/abs/2604.05747), arXiv preprint arXiv:2604.05747 (2026)
 
 ### Peer-Reviewed Conference Presentations
 1. (Poster, peer-reviewed, international) Y. Teranishi, <u>H. Yunoki</u>, D. Chung, N. Wittemeier, T. Shibamiya, Chemically Accurate End-to-End Classical Simulation of Qubitization-Based Quantum Phase Estimation on 1,024 GPUs, USA, November 2026.
