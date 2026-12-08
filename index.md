@@ -45,7 +45,7 @@ show_downloads: false
 
 ## 研究助成・外部資金
 - 2026.04 ~ 現在 : JST次世代研究者挑戦的研究プログラム（SPRING）東京大学「グリーントランスフォーメーション（GX）を先導する高度人材育成（SPRING GX）」プロジェクト生
-- 2025年度 : 知能社会国際卓越大学院プログラム「自主企画活動費 B企画」 採用
+<!-- - 2025年度 : 知能社会国際卓越大学院プログラム「自主企画活動費 B企画」 採用 -->
 - 2024.04 ~ 現在 : 知能社会国際卓越大学院プログラム プログラム生
 
 ## 研究分野
@@ -116,7 +116,7 @@ show_downloads: false
 
 ## Grants and Fellowships
 - 2026.04 ~ Present: Project fellow, JST SPRING Program, The University of Tokyo, "Fostering Advanced Human Resources to Lead Green Transformation (GX)" (SPRING GX)
-- FY2025: Selected for the "Independent Project Activity Fund B" of the International Graduate Program of Innovation for Intelligent World, The University of Tokyo
+<!-- - FY2025: Selected for the "Independent Project Activity Fund B" of the International Graduate Program of Innovation for Intelligent World, The University of Tokyo -->
 - 2024.04 ~ Present: Student fellow, International Graduate Program of Innovation for Intelligent World, The University of Tokyo
 
 ## Research Interests
