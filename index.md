@@ -29,7 +29,7 @@ show_downloads: false
 2. <u>H. Yunoki</u> and Y. Hasegawa, [Kinetic Uncertainty Relation in Collective Dissipative Quantum Many-Body Systems](https://arxiv.org/abs/2604.05747), arXiv preprint arXiv:2604.05747 (2026)
 
 ### 学会 (査読あり)
-1. (ポスター, 国際) Y. Teranishi, <u>H. Yunoki</u>, D. Chung, N. Wittemeier, T. Shibamiya, Chemically Accurate End-to-End Classical Simulation of Qubitization-Based Quantum Phase Estimation on 1,024 GPUs, USA, Nov 2026.
+1. (ポスター, 国際) Y. Teranishi, <u>H. Yunoki</u>, D. Chung, N. Wittemeier, T. Shibamiya, Chemically Accurate End-to-End Classical Simulation of Qubitization-Based Quantum Phase Estimation on 1,024 GPUs, SC26, USA, Nov 2026. [プレスリリース](https://prtimes.jp/main/html/rd/p/000000087.000041464.html)
 2. (口頭, 国際) W. Iuchi\*, K. Harada\*, <u>H. Yunoki</u>\*, K. Mukai, S. Yoshida, T. Yamasaki (*equal contribution), Face Reenactment with Diffusion Model and Its Application to Video Compression, IEEE GCCE 2023, Japan, Oct 2023.
 
 ### 学会 (査読なし)
@@ -99,7 +99,7 @@ show_downloads: false
 2. <u>H. Yunoki</u> and Y. Hasegawa, [Kinetic Uncertainty Relation in Collective Dissipative Quantum Many-Body Systems](https://arxiv.org/abs/2604.05747), arXiv preprint arXiv:2604.05747 (2026)
 
 ### Peer-Reviewed Conference Presentations
-1. (Poster, peer-reviewed, international) Y. Teranishi, <u>H. Yunoki</u>, D. Chung, N. Wittemeier, T. Shibamiya, Chemically Accurate End-to-End Classical Simulation of Qubitization-Based Quantum Phase Estimation on 1,024 GPUs, USA, November 2026.
+1. (Poster, peer-reviewed, international) Y. Teranishi, <u>H. Yunoki</u>, D. Chung, N. Wittemeier, T. Shibamiya, Chemically Accurate End-to-End Classical Simulation of Qubitization-Based Quantum Phase Estimation on 1,024 GPUs, SC26, USA, November 2026.[Press Release](https://qunasys.com/en/news/posts/20261020-project-ai-en)
 2. (Oral, peer-reviewed, international) W. Iuchi\*, K. Harada\*, <u>H. Yunoki</u>\*, K. Mukai, S. Yoshida, T. Yamasaki (*equal contribution), Face Reenactment with Diffusion Model and Its Application to Video Compression, 2023 IEEE 12th Global Conference on Consumer Electronics, Japan, October 2023.
 
 ### Non-Peer-Reviewed Conference Presentations
